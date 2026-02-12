@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Pilates Casa AI",
+  "description": "Treinamento de Pilates personalizado com inteligência artificial para análise de postura e geração de treinos.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
